@@ -24,7 +24,7 @@ function P(src){
  const un=()=>op('-')?(i++,`O('*',${un()},-1)`):op('+')?(i++,`V(${un()})`):prim();
  const pc=()=>{let a=un();for(;op('%');i++)a=`O('/',${a},100)`;return a;};
  const pw=bin(pc,'^'),mu=bin(pw,'*/'),sm=bin(mu,'+-'),cc=bin(sm,'&'),cp=bin(cc,'=<>');
- return[cp(),R];
+ return[cp(),R,ts[i]&&at()];
 }
 function W(text){
  const cells={},od=[];
